@@ -70,40 +70,40 @@ Overall, the sector is **highly fragmented**—no single vendor holds more than 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   Fast, collaborative, self-hosted team knowledge base and wiki built for modern engineering and security teams to maintain living IT policies, runbooks, and SOPs.
 
-- **[Wiki.js (`requarks/wiki`)](https://github.com/requarks/wiki)** [![GitHub stars](https://img.shields.io/github/stars/requarks/wiki?style=social&color=white)](https://github.com/requarks/wiki/stargazers)  
+- **[Wiki.js (`requarks/wiki`)](https://github.com/requarks/wiki)** [![GitHub_Stars](https://img.shields.io/github/stars/requarks/wiki?style=social&color=white)](https://github.com/requarks/wiki/stargazers)  
   Modern, extensible open-source wiki engine supporting Markdown, Git-backed storage, and granular access controls for internal IT policy portals.
 
-- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub_Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
   Simple, self-hosted documentation platform organizing IT procedures, security handbooks, and compliance guides into structured books, chapters, and pages.
 
-- **[Prowler (`prowler-cloud/prowler`)](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
+- **[Prowler (`prowler-cloud/prowler`)](https://github.com/prowler-cloud/prowler)** [![GitHub_Stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
   Apache-2.0 open-source cloud security posture management (CSPM) tool automating hundreds of CIS, SOC 2, ISO 27001, HIPAA, and GDPR compliance checks across AWS, Azure, GCP, and Kubernetes.
 
-- **[Open Policy Agent - OPA (`open-policy-agent/opa`)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent - OPA (`open-policy-agent/opa`)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   CNCF graduated open-source general-purpose Policy-as-Code engine enabling unified, context-aware security policy enforcement across Kubernetes, microservices, CI/CD, and APIs using Rego.
 
-- **[Checkov (`bridgecrewio/checkov`)](https://github.com/bridgecrewio/checkov)** [![GitHub stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social&color=white)](https://github.com/bridgecrewio/checkov/stargazers)  
+- **[Checkov (`bridgecrewio/checkov`)](https://github.com/bridgecrewio/checkov)** [![GitHub_Stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social&color=white)](https://github.com/bridgecrewio/checkov/stargazers)  
   Apache-2.0 static code analysis tool scanning Terraform/OpenTofu, CloudFormation, Kubernetes, Helm, and Dockerfiles against 1,000+ built-in security and compliance policies.
 
-- **[Kyverno (`kyverno/kyverno`)](https://github.com/kyverno/kyverno)** [![GitHub stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
+- **[Kyverno (`kyverno/kyverno`)](https://github.com/kyverno/kyverno)** [![GitHub_Stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
   CNCF incubating Kubernetes-native Policy-as-Code engine allowing security teams to validate, mutate, and enforce cluster security policies as declarative YAML without learning a new language.
 
-- **[Steampipe (`turbot/steampipe`)](https://github.com/turbot/steampipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
+- **[Steampipe (`turbot/steampipe`)](https://github.com/turbot/steampipe)** [![GitHub_Stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
   Open-source zero-ETL SQL engine for querying cloud APIs, SaaS, and code—enabling real-time compliance benchmarks (CIS, SOC 2, HIPAA) and security posture dashboards.
 
-- **[Cloud Custodian (`cloud-custodian/cloud-custodian`)](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
+- **[Cloud Custodian (`cloud-custodian/cloud-custodian`)](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub_Stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
   CNCF open-source rules engine for cloud security and governance enforcing real-time YAML policies for encryption, tagging, IAM least-privilege, and cost compliance across AWS, Azure, and GCP.
 
-- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub_Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
   AGPL-3.0 one-stop open-source GRC platform supporting ISO 27001, SOC 2, NIST CSF, GDPR, and PCI-DSS frameworks, risk assessments, policy libraries, and compliance audits.
 
-- **[Comply (`strongdm/comply`)](https://github.com/strongdm/comply)** [![GitHub stars](https://img.shields.io/github/stars/strongdm/comply?style=social&color=white)](https://github.com/strongdm/comply/stargazers)  
+- **[Comply (`strongdm/comply`)](https://github.com/strongdm/comply)** [![GitHub_Stars](https://img.shields.io/github/stars/strongdm/comply?style=social&color=white)](https://github.com/strongdm/comply/stargazers)  
   Apache-2.0 policy generator and compliance automation toolkit by StrongDM transforming Markdown security policies and YAML procedures into auditor-ready SOC 2/ISO 27001 documentation.
 
-- **[Eramba (`eramba/eramba`)](https://github.com/eramba/eramba)** [![GitHub stars](https://img.shields.io/github/stars/eramba/eramba?style=social&color=white)](https://github.com/eramba/eramba/stargazers)  
+- **[Eramba (`eramba/eramba`)](https://github.com/eramba/eramba)** [![GitHub_Stars](https://img.shields.io/github/stars/eramba/eramba?style=social&color=white)](https://github.com/eramba/eramba/stargazers)  
   Open-source Governance, Risk, and Compliance (GRC) enterprise application managing security policies, review cycles, employee awareness portals, risk registers, and internal controls.
 
 
@@ -189,3 +189,12 @@ Thank you for visiting and exploring this repository! If you find this curated l
 - 📢 **Sharing** it with your team or community
 
 If you'd like to support my work, you can also buy me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)**! ☕
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-IT-Policy-Security-Management&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-IT-Policy-Security-Management_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-IT-Policy-Security-Management_growth.svg">
+  </picture>
+</a>
